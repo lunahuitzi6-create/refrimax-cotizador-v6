@@ -1,0 +1,23 @@
+REFRIMAX WEB V4 — CORRECCIÓN DE FORMATO
+
+1. Extrae todos los archivos ZIP en una misma carpeta.
+2. Abre index.html con Chrome o Edge.
+3. Captura una cotización y selecciona Generar PDF / Imprimir.
+4. Destino: Guardar como PDF; papel: Carta; márgenes: Ninguno;
+   escala: 100%; activar gráficos de fondo; desactivar encabezados y pies de página.
+
+CAMBIOS V4
+- La hoja de cotización mantiene dimensiones físicas carta (8.5 x 11 pulgadas).
+- La vista previa tiene ancho fijo de 816 px y altura fija de 1056 px;
+  en pantallas estrechas puede desplazarse horizontalmente.
+- Se reemplaza el león con la imagen aportada, recortada al contenido visible,
+  conservando proporciones y sin deformaciones.
+- La distribución de la hoja y las fuentes dejan de depender del ancho de pantalla.
+
+IMPORTANTE
+- El formato aún puede requerir ajustes finos de posición frente a la plantilla
+  original, y los conceptos muy largos pueden requerir páginas adicionales.
+- Los datos de sucursales son confidenciales: no publiques este paquete sin
+  separar la base de datos y añadir autenticación.
+
+V5: abre index.html, entra a Cotizaciones desde el panel principal. Los demás módulos son marcadores de futuras funciones. Guardar como PDF abre el diálogo de impresión del navegador; elige Guardar como PDF, carta, escala 100%, sin márgenes ni encabezados y con gráficos de fondo. El botón Guardar conserva una cotización editable. Importa un respaldo JSON de la versión anterior si no aparece tu historial. Uso local; no publicar datos privados.
